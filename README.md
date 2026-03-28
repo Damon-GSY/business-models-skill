@@ -1,6 +1,6 @@
 # Business Models Skill
 
-商业思维模型顾问 Skill，基于刘润《经典商业思维模型手册》25个经典商业思维模型。
+商业思维模型顾问 Skill，基于《经典商业思维模型手册》25个经典商业思维模型。
 
 ## 安装
 
@@ -31,7 +31,7 @@ cp -r business-models-skill ~/.openclaw/skills/
 
 ## 来源
 
-- 刘润《经典商业思维模型手册》
+- 《经典商业思维模型手册》
 - Skill 设计：OpenClaw AgentSkills 格式
 
 ## License
